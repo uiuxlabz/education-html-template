@@ -6,6 +6,10 @@ A premium, framework-free education platform template built with semantic HTML, 
 
 ---
 
+## 📸 Screenshot
+
+![Homepage Preview](screenshot.png)
+
 ## Pages
 
 | Page | File | Description |
